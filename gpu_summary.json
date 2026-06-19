@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "Tucker 500x1000x2000",
+    "time_sec": 0.403383,
+    "extra": "core torch.Size([10, 10, 10])"
+  },
+  {
+    "stage": "Graph SVD 5000",
+    "time_sec": 2.238431,
+    "extra": "top-128 U saved"
+  },
+  {
+    "stage": "PCA (SVD) 100kx64",
+    "time_sec": 0.011964,
+    "extra": ""
+  },
+  {
+    "stage": "Bandwidth test",
+    "time_sec": 0.194545,
+    "extra": "max 69 GB/s"
+  },
+  {
+    "stage": "Eigenvalues mode1",
+    "time_sec": 0,
+    "extra": "cond 1.1e+00"
+  },
+  {
+    "stage": "QR 10000x1000",
+    "time_sec": 0.020532,
+    "extra": ""
+  },
+  {
+    "stage": "Batch inversion 1000x100x100",
+    "time_sec": 0.055831,
+    "extra": ""
+  },
+  {
+    "stage": "Sparse MM 8000x8000",
+    "time_sec": 0.028358,
+    "extra": ""
+  },
+  {
+    "stage": "Cholesky 5000x5000",
+    "time_sec": 0.014049,
+    "extra": ""
+  }
+]

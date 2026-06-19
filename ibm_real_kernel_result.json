@@ -1,0 +1,8 @@
+{
+  "backend": "ibm_marrakesh",
+  "qubits": 156,
+  "real_prob00": 0.102,
+  "sim_prob00": 0.47843695525172814,
+  "fidelity": 0.6235630447482718,
+  "elapsed_sec": 7.4
+}
