@@ -1,0 +1,52 @@
+\documentclass[11pt,a4paper,oneside]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx,booktabs,amsmath,amssymb,mathtools,float,subcaption,longtable}
+\usepackage[margin=2.2cm,left=2.8cm,right=2.2cm,top=2.2cm,bottom=2.2cm]{geometry}
+\usepackage{hyperref}
+\usepackage{orcidlink}
+\usepackage{eso-pic}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{parskip}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=cyan,
+  citecolor=blue,
+  pdftitle={Investor Relations - QuantIQ},
+  pdfauthor={Raja Ram M et al.}
+}
+
+\captionsetup[table]{labelformat=simple, labelsep=period, name=Table, position=above, skip=6pt}
+\captionsetup[figure]{labelformat=simple, labelsep=period, name=Figure, position=below, skip=6pt}
+
+\definecolor{sidebargray}{gray}{0.45}
+\definecolor{openaccess}{gray}{0.35}
+
+\newcommand{\doilink}{10.5281/zenodo.20765960}
+\newcommand{\githubicon}{/usr/share/texlive/texmf-dist/tex/latex/europasscv/icons/github_europass_icon.pdf}
+\newcommand{\githubrepo}{\href{https://github.com/kryptur/Quant-IQ}{\raisebox{-0.15em}{\includegraphics[height=0.95em]{\githubicon}}}}
+\newcommand{\zenodoref}{\href{https://doi.org/\doilink}{doi:\doilink}}
+
+\AddToShipoutPictureBG{%
+  \AtPageLowerLeft{%
+    \put(-18,-0.5\paperheight){%
+      \rotatebox{90}{\textcolor{sidebargray}{\footnotesize\sffamily doi:\doilink}}%
+    }%
+  }%
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\titleformat{\section}{\normalfont\large\sffamily\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\sffamily\bfseries}{\thesubsection}{0.5em}{}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
